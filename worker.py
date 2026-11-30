@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 taguyan
 """The template's worker: one job, ``hello``.
 
 Autona starts it as ``worker.py describe`` (once, at install) and
